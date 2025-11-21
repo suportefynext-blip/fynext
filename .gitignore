@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+*.local
+/.idea
+.DS_Store
+/.vercel
+/.env.*
+package-lock.json
+npm-debug.log
+.firebase
+.cache
+coverage/
