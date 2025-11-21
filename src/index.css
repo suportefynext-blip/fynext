@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ------------------------------------------------ */
+    /* CONFIGURAÇÕES DE COR PRINCIPAIS (DARK MODE) */
+    /* ------------------------------------------------ */
+    
+    /* Fundo principal do layout (Quase Preto, moderno) */
+    --background: 220 14.3% 8.5%; 
+    /* Cor do texto principal (Branco Suave) */
+    --foreground: 210 40% 98%;   
+
+    /* Cor de Ação/Destaque (Azul Vibrante para botões, links, etc.) */
+    --primary: 217.2 91.2% 59.8%; 
+    /* Cor do texto sobre a cor primária (Branco Puro) */
+    --primary-foreground: 0 0% 100%; 
+
+    /* Cor Secundária/Muted (Cinza Claro para fundos sutis e texto secundário) */
+    --muted: 220 14.3% 8.5%; 
+    --muted-foreground: 215.4 16.3% 66.9%; /* Cinza Médio para texto secundário */
+
+    /* Cartões e Popovers (Geralmente a mesma cor do Background) */
+    --card: 220 14.3% 8.5%;
+    --card-foreground: 210 40% 98%;
+ 
+    /* Borda e Input (Sutilmente mais clara que o fundo) */
+    --border: 216 15% 25%;
+    --input: 216 15% 25%;
+
+    /* Cor de Destaque (Accent) */
+    --accent: 216 15% 15%;
+    --accent-foreground: 210 40% 98%;
+
+    /* Destrutiva (Vermelho para erros e exclusão) */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --ring: 217.2 91.2% 59.8%; /* Cor do foco/anel */
+
+    --radius: 0.5rem; /* Raio de borda padrão */
+  }
+}
+
+@layer base {
+  * {
+    /* Aplica a borda definida em --border */
+    @apply border-border;
+  }
+  body {
+    /* Aplica o fundo e a cor do texto definidos acima */
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Removido o background-color manual para usar o bg-background do Tailwind */
+  /* Ajustei os gradientes para serem mais sutis e adequados ao Dark Mode */
+  background-image:
+    radial-gradient(at 27% 37%, hsla(215, 70%, 55%, 0.05) 0px, transparent 50%),
+    radial-gradient(at 97% 21%, hsla(261, 54%, 45%, 0.05) 0px, transparent 50%),
+    radial-gradient(at 52% 99%, hsla(268, 88%, 72%, 0.05) 0px, transparent 50%),
+    radial-gradient(at 10% 29%, hsla(215, 60%, 58%, 0.1) 0px, transparent 50%),
+    radial-gradient(at 97% 96%, hsla(253, 69%, 63%, 0.05) 0px, transparent 50%),
+    radial-gradient(at 33% 50%, hsla(284, 62%, 59%, 0.05) 0px, transparent 50%),
+    radial-gradient(at 79% 53%, hsla(215, 70%, 55%, 0.05) 0px, transparent 50%);
+}

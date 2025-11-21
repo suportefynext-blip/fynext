@@ -1,0 +1,14 @@
+// jsconfig.json
+{
+  "compilerOptions": {
+    // Define a base para a resolução de caminhos
+    "baseUrl": ".",
+    // Mapeia o alias para o TypeScript/JavaScript do editor: 
+    // "@/*" (qualquer coisa após @/) vai para "./src/*"
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  // Inclui todos os arquivos dentro de src para o VS Code analisar
+  "include": ["src/**/*"]
+}
